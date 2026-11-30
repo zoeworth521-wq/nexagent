@@ -19,9 +19,9 @@
     "clean": "node scripts/clean.mjs"
   },
   "devDependencies": {
-    "@types/node": "^22.10.2",
+    "@types/node": "^22.20.7",
     "typescript": "^5.7.2",
-    "vitest": "^5.0.3"
+    "vitest": "^5.1.2"
   },
   "keywords": [
     "ai",
